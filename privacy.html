@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Fortublip.xyz</title>
+    <meta name="description" content="Privacy policy for Fortublip.xyz - learn how we protect your data on our social entertainment platform.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel='shortcut icon' type='image/x-icon' href='favicon.ico' />
+    <style>
+        :root {
+            --primary:#A0522D;
+            --secondary: #FF6584;
+            --accent:  #D2691E;
+            --dark: #2A2A3C;
+            --light: #FFFFFF;
+            --gray: #F8F9FC;
+            --text-dark: #2D3748;
+            --text-light: #718096;
+            --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            --gradient-secondary: linear-gradient(135deg, var(--secondary) 0%, #FF9A8B 100%);
+            --shadow-sm: 0 4px 12px rgba(108, 99, 255, 0.1);
+            --shadow-md: 0 8px 24px rgba(108, 99, 255, 0.15);
+            --shadow-lg: 0 12px 36px rgba(108, 99, 255, 0.2);
+            --border-radius: 12px;
+            --border-radius-lg: 20px;
+            --border-radius-xl: 30px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Subtle background pattern */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(160, 82, 45, 0.03) 0%, transparent 25%),
+                radial-gradient(circle at 85% 30%, rgba(255, 101, 132, 0.03) 0%, transparent 25%),
+                radial-gradient(circle at 50% 80%, rgba(210, 105, 30, 0.03) 0%, transparent 25%);
+            background-size: 100% 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px 0;
+            z-index: 1000;
+            background-color: rgba(42, 42, 60, 0.95);
+        }
+
+        header.scrolled {
+            background-color: rgba(42, 42, 60, 0.95);
+            padding: 12px 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--light);
+            text-decoration: none;
+        }
+
+        .logo-img {
+            width: 42px;
+            height: 42px;
+            margin-right: 10px;
+            background: var(--gradient-primary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-img i {
+            color: white;
+            font-size: 22px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 32px;
+        }
+
+        .nav-link {
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .nav-link:hover {
+            color: var(--accent);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--light);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Page content */
+        .page-content {
+            padding: 120px 0 80px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+        }
+
+        /* Privacy Content */
+        .privacy-content {
+            background-color: var(--light);
+            border-radius: var(--border-radius-lg);
+            padding: 40px;
+            box-shadow: var(--shadow-md);
+            margin-bottom: 30px;
+        }
+
+        .privacy-section {
+            margin-bottom: 30px;
+        }
+
+        .privacy-section h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .privacy-section p {
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        .privacy-section ul {
+            padding-left: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .privacy-section li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .privacy-highlight {
+            background: rgba(160, 82, 45, 0.1);
+            border-left: 4px solid var(--primary);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin: 25px 0;
+        }
+
+        .privacy-highlight h4 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .privacy-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        .privacy-table th, .privacy-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .privacy-table th {
+            background-color: var(--gray);
+            font-weight: 600;
+        }
+
+        .privacy-table tr:hover {
+            background-color: rgba(160, 82, 45, 0.05);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: var(--light);
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.25rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 3px;
+            background: var(--accent);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--light);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .legal-notice {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-top: 30px;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .responsible-entertainment {
+            margin-top: 2rem;
+        }
+
+        .responsible-entertainment h5 {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        .responsible-logos {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .responsible-logos img {
+            max-height: 30px;
+            border-radius: 5px;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 968px) {
+            .nav-menu {
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .privacy-content {
+                padding: 25px;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .footer-column h3::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .privacy-table {
+                display: block;
+                overflow-x: auto;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                flex-direction: column;
+                background-color: var(--dark);
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+                padding: 20px 0;
+                gap: 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 15px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .page-content {
+                 padding: 140px 0 80px;
+            }
+            
+            .privacy-content {
+                padding: 20px 15px;
+            }
+            
+            .privacy-table th, .privacy-table td {
+                padding: 8px 10px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-img">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                FORTUBLIP.XYZ
+            </a>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="play.html" class="nav-link">Explore</a></li>
+                <li><a href="disclaimer.html" class="nav-link">Disclaimer</a></li>
+                <li><a href="terms.html" class="nav-link">Terms</a></li>
+                <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Privacy Policy Page Content -->
+    <div class="page-content">
+        <div class="container">
+            <h2 class="section-title">Privacy Policy</h2>
+            
+            <div class="privacy-content">
+                <div class="privacy-section">
+                    <h3>1. Introduction</h3>
+                    <p>Welcome to Fortublip.xyz ("we," "our," or "us"). We are committed to protecting your personal information and your right to privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website https://fortublip.xyz.</p>
+                    <p>If you have any questions or concerns about our policy, or our practices with regards to your personal information, please contact us at privacy@fortublip.xyz.</p>
+                    
+                    <div class="privacy-highlight">
+                        <h4>Please read this privacy policy carefully</h4>
+                        <p>By using our website, you consent to our Privacy Policy and agree to its terms. This policy applies to all visitors, users, and others who access our website.</p>
+                    </div>
+                </div>
+                
+                <div class="privacy-section">
+                    <h3>2. Information We Collect</h3>
+                    <p>We collect information that you provide directly to us and automatically when you use our website:</p>
+                    
+                    <h4>Personal Information You Disclose to Us</h4>
+                    <p>We collect personal information that you voluntarily provide to us when registering an account, expressing an interest in obtaining information about us or our products and services, or otherwise contacting us.</p>
+                    <p>The personal information we collect may include the following:</p>
+                    <ul>
+                        <li>Name and contact data (email address)</li>
+                        <li>Credentials (passwords, password hints, and similar security information)</li>
+                        <li>Profile information (username, avatar, preferences)</li>
+                    </ul>
+                    
+                    <h4>Information Automatically Collected</h4>
+                    <p>We automatically collect certain information when you visit, use, or navigate the website. This information does not reveal your specific identity but may include device and usage information:</p>
+                    <ul>
+                        <li>Log and usage data (IP address, browser type, pages visited)</li>
+                        <li>Device information (device type, operating system)</li>
+                        <li>Location data (general location based on IP address)</li>
+                    </ul>
+                </div>
+                
+                <div class="privacy-section">
+                    <h3>3. How We Use Your Information</h3>
+                    <p>We use personal information collected via our website for a variety of business purposes described below:</p>
+                    
+                    <table class="privacy-table">
+                        <tr>
+                            <th>Purpose</th>
+                            <th>Description</th>
+                        </tr>
+                        <tr>
+                            <td>Account Creation</td>
+                            <td>To create and manage your account</td>
+                        </tr>
+                        <tr>
+                            <td>Service Delivery</td>
+                            <td>To provide and maintain our services</td>
+                        </tr>
+                        <tr>
+                            <td>Communication</td>
+                            <td>To send administrative information and updates</td>
+                        </tr>
+                        <tr>
+                            <td>Security & Fraud Prevention</td>
+                            <td>To protect our services and users</td>
+                        </tr>
+                        <tr>
+                            <td>Analytics & Improvement</td>
+                            <td>To analyze usage and improve our website</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="privacy-section">
+                    <h3>4. Cookies and Tracking Technologies</h3>
+                    <p>We may use cookies and similar tracking technologies to access or store information. Specific information about how we use such technologies and how you can refuse certain cookies is set out in our Cookie Policy.</p>
+                    
+                    <div class="privacy-highlight">
+                        <h4>Types of Cookies We Use</h4>
+                        <ul>
+                            <li><strong>Essential Cookies:</strong> Necessary for the website to function properly</li>
+                            <li><strong>Performance Cookies:</strong> Help us understand how visitors interact with our website</li>
+                            <li><strong>Functionality Cookies:</strong> Enable enhanced functionality and personalization</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="privacy-section">
+                    <h3>5. Data Sharing and Disclosure</h3>
+                    <p>We may share information in the following situations:</p>
+                    
+                    <h4>With Your Consent</h4>
+                    <p>We may disclose your personal information for any other purpose with your consent.</p>
+                    
+                    <h4>Legal Obligations</h4>
+                    <p>We may disclose your information where we are legally required to do so in order to comply with applicable law, governmental requests, judicial proceedings, court orders, or legal processes.</p>
+                    
+                    <h4>Service Providers</h4>
+                    <p>We may share your data with third-party vendors, service providers, contractors, or agents who perform services for us and require access to such information to do that work.</p>
+                </div>
+                
+                <div class="privacy-section">
+                    <h3>6. Data Retention</h3>
+                    <p>We will only keep your personal information for as long as it is necessary for the purposes set out in this privacy policy, unless a longer retention period is required or permitted by law.</p>
+                    <p>When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymize it.</p>
+                </div>
+                
+                <div class="privacy-section">
+                    <h3>7. Your Privacy Rights</h3>
+                    <p>Depending on your location, you may have the following rights regarding your personal information:</p>
+                    <ul>
+                        <li><strong>Access:</strong> You can request copies of your personal data</li>
+                        <li><strong>Rectification:</strong> You can request that we correct any information you believe is inaccurate</li>
+                        <li><strong>Erasure:</strong> You can request that we erase your personal data under certain conditions</li>
+                        <li><strong>Restrict Processing:</strong> You can request that we restrict the processing of your personal data</li>
+                        <li><strong>Data Portability:</strong> You can request that we transfer the data that we have collected to another organization</li>
+                        <li><strong>Object to Processing:</strong> You can object to our processing of your personal data</li>
+                    </ul>
+                </div>
+                
+                <div class="privacy-section">
+                    <h3>8. Children's Privacy</h3>
+                    <p>Our website is not intended for children under the age of 18. We do not knowingly collect personally identifiable information from children under 18.</p>
+                    <p>If you become aware that a child has provided us with personal information without parental consent, please contact us. If we become aware that we have collected personal information from children without verification of parental consent, we take steps to remove that information from our servers.</p>
+                </div>
+                
+                <div class="privacy-section">
+                    <h3>9. Updates to This Policy</h3>
+                    <p>We may update our privacy policy from time to time. We will notify you of any changes by posting the new privacy policy on this page and updating the "Last Updated" date at the bottom of this policy.</p>
+                    <p>You are advised to review this privacy policy periodically for any changes. Changes to this privacy policy are effective when they are posted on this page.</p>
+                </div>
+                
+                <div class="privacy-section">
+                    <h3>10. Contact Us</h3>
+                    <p>If you have questions or comments about this policy, you may contact our Data Protection Officer (DPO) at:</p>
+                    <ul>
+                        <li>Email: privacy@fortublip.xyz</li>
+                        <!-- <li>Postal Address: Fortublip.xyz, 123 Creative Lane, Digital City, DC 10101</li> -->
+                    </ul>
+                </div>
+                
+                <div class="privacy-section">
+                    <p><strong>Last Updated:</strong> January 15, 2025</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>Fortublip.xyz</h3>
+                    <p>Creating meaningful connections through imaginative social entertainment experiences that inspire creativity and joy.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="play.html">Explore</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="#">Responsible Play</a></li>
+                        <li><a href="#">Age Restrictions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">System Status</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="legal-notice">
+                <p>Entertainment Notice: Fortublip.xyz is intended for users 18 years and older. All content is provided for entertainment purposes only with no financial elements involved. No real currency can be spent or won.</p>
+            </div>
+
+            <div class="responsible-entertainment">
+                <h5>Responsible Entertainment</h5>
+                <div class="responsible-logos">
+                    <a href="https://www.gamblingtherapy.org/" target="_blank">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40' viewBox='0 0 100 40'><rect width='100' height='40' fill='%23f8f9fa' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%23121212'>Entertainment Therapy</text></svg>" alt="Support for responsible entertainment">
+                    </a>
+                    <a href="https://www.gambleaware.org/" target="_blank">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40' viewBox='0 0 100 40'><rect width='100' height='40' fill='%23f8f9fa' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%23121212'>PlayAware</text></svg>" alt="Entertainment awareness">
+                    </a>
+                    <a href="https://www.gamstop.co.uk/" target="_blank">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40' viewBox='0 0 100 40'><rect width='100' height='40' fill='%23f8f9fa' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%23121212'>PlayStop</text></svg>" alt="Entertainment control">
+                    </a>
+                </div>
+            </div><br>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Fortublip.xyz Interactive. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars'></i>';
+        });
+    </script>
+</body>
+</html>
